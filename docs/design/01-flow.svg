@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" font-family="PingFang SC, Helvetica Neue, sans-serif">
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5a5c68"/>
+    </marker>
+  </defs>
+  <rect width="1400" height="620" fill="#14151a"/>
+  <text x="40" y="46" fill="#e8e8ee" font-size="24" font-weight="600">图 1 · 一个入口，两种触发：点击模型按钮 / 按快捷键</text>
+  <text x="40" y="72" fill="#8f90a0" font-size="14">面板从按钮位置展开，并把「当前设置」滚动到它自己的位置</text>
+
+  <!-- Panel A -->
+  <rect x="40" y="100" width="420" height="430" rx="14" fill="#1e1f26" stroke="#33353f"/>
+  <text x="62" y="134" fill="#c9cad6" font-size="14" font-weight="600">① 触发</text>
+  <rect x="62" y="160" width="376" height="160" rx="12" fill="#17181d" stroke="#2b2d36"/>
+  <text x="80" y="196" fill="#6f7180" font-size="13">描述你想构建的内容，/ 调用指令，@ 文件或对话</text>
+  <circle cx="84" cy="286" r="13" fill="#262832" stroke="#3a3c47"/>
+  <text x="79" y="291" fill="#9a9aa6" font-size="14">+</text>
+  <text x="110" y="291" fill="#9a9aa6" font-size="13">工作区内修改</text>
+  <rect x="252" y="272" width="112" height="28" rx="14" fill="#262832" stroke="#7c8cff" stroke-width="1.5"/>
+  <text x="264" y="291" fill="#dfe0ea" font-size="12">当前模型 ▾</text>
+  <circle cx="392" cy="286" r="14" fill="#3a3f63"/>
+  <path d="M388 291 l4 -8 l4 8 z" fill="#c9cbff"/>
+  <!-- keycap -->
+  <rect x="252" y="328" width="150" height="32" rx="7" fill="#262832" stroke="#5a5c68"/>
+  <text x="266" y="350" fill="#e8e8ee" font-size="14">Control + M</text>
+  <text x="356" y="349" fill="#8f90a0" font-size="10">默认</text>
+  <text x="252" y="380" fill="#6f7180" font-size="11">Windows / Linux：Ctrl + M</text>
+  <text x="62" y="414" fill="#8f90a0" font-size="13">· 走官方 shortcuts 服务：可改键、冲突会被拦下；终端区排除</text>
+  <text x="62" y="438" fill="#8f90a0" font-size="13">· 避开 ⌘M（系统最小化）；Control 组合在 macOS 是常规用法</text>
+  <text x="62" y="476" fill="#5f6170" font-size="12">点击按钮与按快捷键走同一条 open() 路径</text>
+
+  <path d="M472 315 l28 0" stroke="#5a5c68" stroke-width="1.6" marker-end="url(#ar)"/>
+
+  <!-- Panel B -->
+  <rect x="512" y="100" width="360" height="430" rx="14" fill="#1e1f26" stroke="#33353f"/>
+  <text x="534" y="134" fill="#c9cad6" font-size="14" font-weight="600">② 展开动画</text>
+  <rect x="556" y="190" width="150" height="26" rx="13" fill="#2a2c36" stroke="#7c8cff" stroke-dasharray="4 3"/>
+  <text x="566" y="208" fill="#a8b0ff" font-size="11">按钮原位（t=0）</text>
+  <rect x="534" y="236" width="316" height="230" rx="12" fill="#22232b" stroke="#7c8cff" stroke-dasharray="5 4"/>
+  <text x="548" y="262" fill="#a8b0ff" font-size="11">面板终态（t=200ms）</text>
+  <rect x="552" y="276" width="280" height="34" rx="8" fill="#262832"/>
+  <rect x="552" y="318" width="280" height="34" rx="8" fill="#262832"/>
+  <rect x="552" y="360" width="280" height="34" rx="8" fill="#2e3a35" stroke="#5fd1a6"/>
+  <rect x="552" y="402" width="280" height="34" rx="8" fill="#262832"/>
+  <path d="M508 300 q-24 40 20 62" stroke="#7c8cff" stroke-width="1.4" fill="none" marker-end="url(#ar)"/>
+  <text x="534" y="492" fill="#8f90a0" font-size="13">FLIP：量测按钮矩形 → 缩放/位移到面板矩形</text>
+  <text x="534" y="514" fill="#8f90a0" font-size="13">200ms · cubic-bezier(.2,.8,.2,1) · 尊重 reduced-motion</text>
+
+  <path d="M884 315 l28 0" stroke="#5a5c68" stroke-width="1.6" marker-end="url(#ar)"/>
+
+  <!-- Panel C -->
+  <rect x="924" y="100" width="436" height="430" rx="14" fill="#1e1f26" stroke="#33353f"/>
+  <text x="946" y="134" fill="#c9cad6" font-size="14" font-weight="600">③ 落位</text>
+  <rect x="946" y="152" width="392" height="300" rx="12" fill="#22232b" stroke="#2b2d36"/>
+  <rect x="960" y="204" width="364" height="26" rx="8" fill="#1b1c22"/>
+  <rect x="960" y="236" width="364" height="26" rx="8" fill="#1b1c22"/>
+  <rect x="960" y="268" width="364" height="26" rx="8" fill="#1b1c22"/>
+  <rect x="960" y="300" width="364" height="30" rx="8" fill="#2e3a35" stroke="#5fd1a6" stroke-width="1.5"/>
+  <rect x="960" y="338" width="364" height="26" rx="8" fill="#1b1c22"/>
+  <rect x="960" y="370" width="364" height="26" rx="8" fill="#1b1c22"/>
+  <circle cx="1352" cy="315" r="4" fill="#5fd1a6"/>
+  <text x="1306" y="360" fill="#5fd1a6" font-size="10">锚点 40%</text>
+  <text x="946" y="476" fill="#8f90a0" font-size="13">当前设置滚到「距顶 40%」的锚点，而不是顶部</text>
+  <text x="946" y="498" fill="#8f90a0" font-size="13">上下两段（pin / 最近 / 高频）同时可见，不需要找</text>
+</svg>

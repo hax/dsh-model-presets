@@ -1,0 +1,3 @@
+- insert:
+    - id: model-presets
+      name: 'dsh-model-presets'

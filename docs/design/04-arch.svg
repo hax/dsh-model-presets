@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1430" height="660" font-family="PingFang SC, Helvetica Neue, sans-serif">
+<defs>
+ <marker id="a1" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8f90a0"/></marker>
+ <marker id="a2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c9a0ff"/></marker>
+</defs>
+<rect width="1430" height="660" fill="#14151a"/>
+<text x="40" y="44" fill="#e8e8ee" font-size="24" font-weight="600">图 4 · 一个 bundle，两个半身</text>
+<text x="40" y="70" fill="#8f90a0" font-size="14">UI 与快捷键在 Client；统计与「一次改三样」必须在 Host</text>
+<rect x="50" y="120" width="470" height="380" rx="14" fill="#1e1f26" stroke="#33353f"/><rect x="50" y="120" width="470" height="42" rx="14" fill="#7c8cff22"/><text x="68" y="147" fill="#7c8cff" font-size="14" font-weight="600">CLIENT（浏览器）</text><text x="68" y="186" fill="#cfd0da" font-size="13">接管模型席</text><text x="68" y="204" fill="#6f7180" font-size="11">conversation.input.model → 本插件面板</text><text x="68" y="242" fill="#cfd0da" font-size="13">列表 / 编辑 / 动画</text><text x="68" y="260" fill="#6f7180" font-size="11">分区渲染、原地编辑、FLIP 展开与滚动锚定</text><text x="68" y="298" fill="#cfd0da" font-size="13">快捷键命令</text><text x="68" y="316" fill="#6f7180" font-size="11">ctx.shortcuts.register → 可改键、冲突检查</text><text x="68" y="354" fill="#cfd0da" font-size="13">apply 一次事务</text><text x="68" y="372" fill="#6f7180" font-size="11">先写模型 → 再团队 → 再权限（失败回退提示）</text><rect x="580" y="120" width="470" height="380" rx="14" fill="#1e1f26" stroke="#33353f"/><rect x="580" y="120" width="470" height="42" rx="14" fill="#5fd1a622"/><text x="598" y="147" fill="#5fd1a6" font-size="14" font-weight="600">HOST（Node）</text><text x="598" y="186" fill="#cfd0da" font-size="13">pins 存储</text><text x="598" y="204" fill="#6f7180" font-size="11">$DSH_HOME/model-presets.json · 原子写 + 版本号</text><text x="598" y="242" fill="#cfd0da" font-size="13">使用统计</text><text x="598" y="260" fill="#6f7180" font-size="11">ctx.sessionQuery 扫近 30 天日志，折叠成计数</text><text x="598" y="298" fill="#cfd0da" font-size="13">应用器</text><text x="598" y="316" fill="#6f7180" font-size="11">selectModel / agentTeams.setEnabled / permissionPresets.set</text><text x="598" y="354" fill="#cfd0da" font-size="13">自有 Remote</text><text x="598" y="372" fill="#6f7180" font-size="11">presets.list · presets.save · presets.apply</text><rect x="1150" y="120" width="240" height="380" rx="14" fill="#1e1f26" stroke="#33353f"/><rect x="1150" y="120" width="240" height="42" rx="14" fill="#c9a0ff22"/><text x="1168" y="147" fill="#c9a0ff" font-size="14" font-weight="600">会话日志</text><text x="1168" y="186" fill="#cfd0da" font-size="13">model/selection</text><text x="1168" y="204" fill="#6f7180" font-size="11">provider + model + effort</text><text x="1168" y="242" fill="#cfd0da" font-size="13">team/mode</text><text x="1168" y="260" fill="#6f7180" font-size="11">enabled</text><text x="1168" y="298" fill="#cfd0da" font-size="13">permission/preset</text><text x="1168" y="316" fill="#6f7180" font-size="11">preset + 沙箱 + 审批</text>
+<path d="M520 286 l52 0" stroke="#8f90a0" stroke-width="1.6" marker-end="url(#a1)"/>
+<path d="M580 330 l-52 0" stroke="#8f90a0" stroke-width="1.6" marker-end="url(#a1)"/>
+<text x="506" y="276" fill="#8f90a0" font-size="11">Remote 调用</text>
+<text x="500" y="352" fill="#8f90a0" font-size="11" text-anchor="end">结果 + 失败码</text>
+<path d="M1050 300 l92 0" stroke="#c9a0ff" stroke-width="1.6" marker-end="url(#a2)"/>
+<text x="1058" y="288" fill="#c9a0ff" font-size="11">sessionQuery 读</text>
+<text x="1058" y="336" fill="#5fd1a6" font-size="11">apply 追加事件</text>
+
+<rect x="50" y="546" width="1330" height="86" rx="12" fill="#1a1b21" stroke="#2b2d36"/>
+<text x="70" y="574" fill="#cfd0da" font-size="13" font-weight="600">为什么权限必须走 Host</text>
+<text x="70" y="598" fill="#9a9aa6" font-size="12">切换权限预设的 permissionPresets.set(session, name) 不是远程方法；Client 只能拿到 catalog。自建一个 Remote 才能把「模型 + 团队 + 权限」做成一次原子应用。</text>
+<text x="70" y="620" fill="#6f7180" font-size="12">团队开关同理：官方 setEnabled 是远程方法，但只接受 root 会话——子代理里自动禁用，避免 TEAM_LEAD_REQUIRED。</text>
+</svg>

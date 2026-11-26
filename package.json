@@ -1,0 +1,47 @@
+{
+  "name": "dsh-model-presets",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-model-selection"
+      ],
+      "external": [
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ]
+    }
+  },
+  "description": "Model presets for DeepSeek Harness: bind model, reasoning effort, agent-team switch and permission preset into one named preset and apply all four at once.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hax/dsh-model-presets.git"
+  },
+  "homepage": "https://github.com/hax/dsh-model-presets",
+  "bugs": {
+    "url": "https://github.com/hax/dsh-model-presets/issues"
+  },
+  "license": "MIT"
+}

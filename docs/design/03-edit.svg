@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" font-family="PingFang SC, Helvetica Neue, sans-serif">
+<defs><marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5fd1a6"/></marker>
+<marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c8cff"/></marker></defs>
+<rect width="1200" height="560" fill="#14151a"/>
+<text x="40" y="44" fill="#e8e8ee" font-size="22" font-weight="600">图 3 · 编辑：不展开，原地把每个值变成可编辑</text>
+<text x="40" y="68" fill="#8f90a0" font-size="13">行高只多 12px；不弹窗、不换布局</text>
+<rect x="60" y="112" width="700" height="40" rx="9" fill="#22232b" stroke="#2b2d36"/>
+<rect x="74" y="121" width="22" height="22" rx="6" fill="#3a3323" stroke="#ffcf6b"/><text x="85" y="136" fill="#ffcf6b" font-size="12" text-anchor="middle" font-weight="600">A</text>
+<text x="106" y="137" fill="#e8e8ee" font-size="13">flash@Provider A</text>
+<rect x="224" y="122" width="44" height="20" rx="10.0" fill="#2c3550" stroke="#3f4a75"/><text x="246.0" y="136.0" fill="#cdd3ff" font-size="11" text-anchor="middle">max</text>
+<rect x="274" y="122" width="48" height="20" rx="10.0" fill="#20362e" stroke="#2f5a49"/><text x="298.0" y="136.0" fill="#9fe3c6" font-size="11" text-anchor="middle">团队</text>
+<rect x="328" y="122" width="80" height="20" rx="10.0" fill="#33294a" stroke="#4b3a6b"/><text x="368.0" y="136.0" fill="#e0c8ff" font-size="11" text-anchor="middle">自动审查</text>
+<text x="700" y="137" fill="#9a9aa6" font-size="11" text-anchor="middle">编辑</text>
+<path d="M410 166 l0 26" stroke="#7c8cff" stroke-width="1.5" marker-end="url(#b)"/>
+<text x="422" y="184" fill="#7c8cff" font-size="11">点「编辑」/「pin」</text>
+<rect x="60" y="204" width="700" height="52" rx="10" fill="#1b1c22" stroke="#7c8cff" stroke-width="1.2"/>
+<rect x="74" y="219" width="22" height="22" rx="6" fill="#3a3323" stroke="#ffcf6b"/><text x="85" y="234" fill="#ffcf6b" font-size="12" text-anchor="middle" font-weight="600">A</text>
+<rect x="106" y="215" width="228" height="30" rx="7" fill="#101116" stroke="#3f4a75"/>
+<text x="116" y="235" fill="#e8e8ee" font-size="12">model-alpha@Provider A</text>
+<rect x="344" y="215" width="72" height="30" rx="7" fill="#101116" stroke="#3f4a75"/>
+<text x="356" y="235" fill="#cdd3ff" font-size="12">max</text><text x="404" y="234" fill="#6f7180" font-size="9">▼</text>
+<rect x="426" y="219" width="44" height="22" rx="11" fill="#2f6f57"/><circle cx="458" cy="230" r="8" fill="#5fd1a6"/>
+<rect x="482" y="215" width="108" height="30" rx="7" fill="#101116" stroke="#3f4a75"/>
+<text x="492" y="235" fill="#e0c8ff" font-size="12">自动审查</text><text x="576" y="234" fill="#6f7180" font-size="9">▼</text>
+<rect x="600" y="217" width="52" height="26" rx="7" fill="#1f2028" stroke="#3a3c47"/><text x="626" y="234" fill="#9a9aa6" font-size="11" text-anchor="middle">取消</text>
+<rect x="658" y="217" width="64" height="26" rx="7" fill="#2f3a63" stroke="#7c8cff"/><text x="690" y="234" fill="#dfe3ff" font-size="11" text-anchor="middle">确认</text>
+<g opacity="0.9"><circle cx="740" cy="222" r="1.6" fill="#8f90a0"/><circle cx="746" cy="222" r="1.6" fill="#8f90a0"/><circle cx="740" cy="230" r="1.6" fill="#8f90a0"/><circle cx="746" cy="230" r="1.6" fill="#8f90a0"/><circle cx="740" cy="238" r="1.6" fill="#8f90a0"/><circle cx="746" cy="238" r="1.6" fill="#8f90a0"/></g>
+<text x="40" y="308" fill="#e8e8ee" font-size="14" font-weight="600">pin 行拖拽（只在编辑态出现把手）</text>
+<text x="40" y="328" fill="#8f90a0" font-size="12">确认后：新 pin 追加到末尾；已有 pin 保持原位；字母冲突则旧的那条自动让出</text>
+<rect x="60" y="380" width="330" height="36" rx="8" fill="#22232b" stroke="#2b2d36"/><text x="76" y="403" fill="#9a9aa6" font-size="12">A · flash@Provider A</text><circle cx="362" cy="393" r="1.5" fill="#8f90a0"/><circle cx="367" cy="393" r="1.5" fill="#8f90a0"/><circle cx="362" cy="398" r="1.5" fill="#8f90a0"/><circle cx="367" cy="398" r="1.5" fill="#8f90a0"/><circle cx="362" cy="403" r="1.5" fill="#8f90a0"/><circle cx="367" cy="403" r="1.5" fill="#8f90a0"/><rect x="60" y="424" width="330" height="36" rx="8" fill="#22232b" stroke="#2b2d36"/><text x="76" y="447" fill="#9a9aa6" font-size="12">B · sol@Provider C</text><circle cx="362" cy="437" r="1.5" fill="#8f90a0"/><circle cx="367" cy="437" r="1.5" fill="#8f90a0"/><circle cx="362" cy="442" r="1.5" fill="#8f90a0"/><circle cx="367" cy="442" r="1.5" fill="#8f90a0"/><circle cx="362" cy="447" r="1.5" fill="#8f90a0"/><circle cx="367" cy="447" r="1.5" fill="#8f90a0"/><rect x="60" y="468" width="330" height="36" rx="8" fill="#2c3a34" stroke="#5fd1a6"/><text x="76" y="491" fill="#c7f0de" font-size="12">C · 新 pin</text><circle cx="362" cy="481" r="1.5" fill="#8f90a0"/><circle cx="367" cy="481" r="1.5" fill="#8f90a0"/><circle cx="362" cy="486" r="1.5" fill="#8f90a0"/><circle cx="367" cy="486" r="1.5" fill="#8f90a0"/><circle cx="362" cy="491" r="1.5" fill="#8f90a0"/><circle cx="367" cy="491" r="1.5" fill="#8f90a0"/><path d="M404 486 C 448 486, 448 398, 410 396" stroke="#5fd1a6" stroke-width="1.5" fill="none" stroke-dasharray="4 3" marker-end="url(#g)"/>
+<text x="470" y="404" fill="#6f7180" font-size="11">松手才写库</text>
+</svg>
