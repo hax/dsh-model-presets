@@ -22,7 +22,7 @@
 
 ## 数据
 
-- 只存在浏览器 `localStorage`（`dsh.modelPresets.v1`，schema 2，字段 `starred`），不联网、不上传。
+- 只存在浏览器 `localStorage`（`dsh.modelPresets.v1`，schema 2，字段 `starred`）。**这是有意的设计**：不联网、不上传、不做账号与跨设备同步；数据跟着这台浏览器走。
 - 使用统计是本地估算：点应用、以及每次打开面板时补记当前设置。
 
 ## 安装
@@ -36,7 +36,3 @@ dsh plugin --profile web add dsh-model-presets
 - 权限预设与团队开关都来自宿主插件；缺任一时，对应字段隐藏，应用时跳过。
 - 权限预设通过 `/permission <preset>` 命令套用。
 - 团队开关只对主会话有效，子代理会话里不可用。
-
-## 限制
-
-- 预设只存在本机浏览器，换设备不共享；清除站点数据会一并丢失。
